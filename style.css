@@ -1,0 +1,255 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8F5FF;
+    color:#651058;
+    padding-top:80px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:rgba(120, 30, 101, 0.9)!important;
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+    font-size:1.7rem;
+    font-weight:700;
+    color:white!important;
+}
+
+.nav-link{
+    color:white!important;
+    margin-left:20px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#feb4fe!important;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#d928bb,#f755f7,#fc84f4);
+    color:white;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    border:7px solid white;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+.profile-img:hover{
+    transform:scale(1.08);
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.hero .btn{
+    background:white;
+    color:#ed3ae1;
+    border:none;
+    border-radius:40px;
+    padding:14px 35px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero .btn:hover{
+    transform:translateY(-5px);
+    background:#EEE;
+}
+
+/* TITULOS */
+
+section h2{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:50px;
+    color:#b621ac;
+}
+
+/* PORTFOLIO */
+
+#portfolio{
+    padding:90px 0;
+}
+
+.card{
+    border:none;
+    border-radius:25px;
+    overflow:hidden;
+    transition:.4s;
+    background:white;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 45px rgba(216, 58, 237, 0.25);
+}
+
+.card img{
+    height:230px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.card-body{
+    padding:25px;
+}
+
+.card-title{
+    color:#d328d9;
+    font-weight:700;
+}
+
+.card .btn{
+    background:#db3aed;
+    border:none;
+    border-radius:30px;
+}
+
+.card .btn:hover{
+    background:#b621a2;
+}
+
+/* ABOUT */
+
+#about{
+    background:white;
+    padding:90px 0;
+}
+
+#about hr{
+    width:120px;
+    margin:auto;
+    height:5px;
+    border:none;
+    border-radius:20px;
+    background:#f755c6;
+}
+
+#about p{
+    max-width:850px;
+    margin:40px auto;
+    line-height:2;
+    text-align:center;
+}
+
+/* CONTACTO */
+
+#contact{
+    padding:90px 0;
+}
+
+.formulario{
+    max-width:700px;
+}
+
+.form-control{
+    border-radius:15px;
+    padding:14px;
+    border:2px solid #DDD6FE;
+}
+
+.form-control:focus{
+    border-color:#f755d7;
+    box-shadow:0 0 15px rgba(168,85,247,.2);
+}
+
+#contact .btn{
+    background:#d83aed;
+    border:none;
+    border-radius:30px;
+    padding:14px;
+}
+
+#contact .btn:hover{
+    background:#af21b6;
+}
+
+/* FOOTER */
+
+footer{
+    background:#5f0764!important;
+}
+
+footer h5{
+    font-weight:700;
+}
+
+.redes a{
+    color:white;
+    font-size:2rem;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.redes a:hover{
+    color:#f884fc;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero{
+padding:120px 20px;
+min-height:auto;
+}
+
+.hero h1{
+font-size:2.7rem;
+}
+
+.profile-img{
+width:170px;
+height:170px;
+}
+
+.redes{
+text-align:center!important;
+margin-top:20px;
+}
+
+footer .col-md-6{
+text-align:center;
+}
+
+}
